@@ -1,192 +1,291 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body id="top">
 
-<header>
-    <h1>Sushiksha Katuwal</h1>
-    <p>Computer engineering student</p>
+<div class="portfolio-layout">
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#interest">Interests</a>
-        <a href="#contacts">Contact</a>
-    </nav>
-</header>
+    <!-- LEFT SIDE -->
+    <div class="left-column">
 
-<main>
+        <!-- HEADER -->
+        <header>
 
-    <!-- ABOUT ME -->
-    <section id="about">
-        <h2>About Me</h2>
+            <h1>Sushiksha Katuwal</h1>
 
-        <img src="me2.jpg" alt="Profile picture" width="150">
+            <p>Computer engineering student</p>
 
-        <p>
-            A third year computer engineering student learning full
-            stack web development. I am very interested in learning
-            new technologies and developing innovative solutions.
-        </p>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#interest">Interests</a>
+                <a href="#contacts">Contact</a>
+            </nav>
 
-        <p>
-            Visit
-            <a href="https://developer.mozilla.org/"
-               target="_blank" rel="noopener">
-                MDN Web Docs
-            </a>
-            to learn HTML.
-        </p>
-    </section>
+        </header>
 
-    <!-- EDUCATION -->
-    <section id="education">
-        <h2>Education</h2>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Level</th>
-                    <th>Institution</th>
-                    <th>Year</th>
-                </tr>
-            </thead>
+        <main>
 
-            <tbody>
-                <tr>
-                    <td>Bachelor running</td>
-                    <td>ACEM</td>
-                    <td>2081-present</td>
-                </tr>
+            <!-- ABOUT ME -->
+            <section id="about">
 
-                <tr>
-                    <td>+2 Science</td>
-                    <td>Prasadi Academy</td>
-                    <td>2079-2081</td>
-                </tr>
+                <h2>About Me</h2>
 
-                <tr>
-                    <td>SEE</td>
-                    <td>Shuvatara School</td>
-                    <td>2078</td>
-                </tr>
-            </tbody>
-        </table>
-    </section>
+                <img src="me2.jpg"
+                     alt="Profile picture">
 
-    <!-- INTERESTS AND GOALS -->
-    <section id="interest">
+                <p>
+                    I am a third-year computer engineering
+                    student learning full stack web development.
+                    I am very interested in learning new
+                    technologies and developing innovative
+                    solutions.
+                </p>
 
-        <h2>Interests and Goals</h2>
+                <p>
+                    Visit
+                    <a href="https://developer.mozilla.org/"
+                       target="_blank"
+                       rel="noopener">
+                        MDN Web Docs
+                    </a>
+                    to learn HTML.
+                </p>
 
-        <div class="interest-container">
+            </section>
 
-            <div class="interest-box">
-                <h3>My hobbies</h3>
 
-                <ul>
-                    <li>Listening music and dancing</li>
-                    <li>Playing badminton</li>
-                    <li>Travelling</li>
-                    <li>Knitting and crafting</li>
-                </ul>
-            </div>
+            <!-- EDUCATION -->
+            <section id="education">
 
-            <div class="interest-box">
-                <h3>My goals</h3>
+                <h2>Education</h2>
 
-                <ol>
-                    <li>Build a better project</li>
-                    <li>Develop and use any skill</li>
-                    <li>Learn playing guitar</li>
-                </ol>
-            </div>
+                <table>
 
-        </div>
-    </section>
+                    <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
 
-    <!-- CONTACT FORM -->
-    <section id="contacts">
+                    <tbody>
 
-        <h2>Contact Me</h2>
+                        <tr>
+                            <td>Bachelor (running)</td>
+                            <td>ACEM</td>
+                            <td>2081-present</td>
+                        </tr>
 
-        <form action="#" method="post">
+                        <tr>
+                            <td>+2 Science</td>
+                            <td>Prasadi Academy</td>
+                            <td>2079-2081</td>
+                        </tr>
 
-            <label for="name">Full name:</label>
-            <input type="text" id="name" name="name" required>
+                        <tr>
+                            <td>SEE</td>
+                            <td>Shuvatara School</td>
+                            <td>2078</td>
+                        </tr>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
+                    </tbody>
 
-            <label for="phone">Phone (10 digits):</label>
-            <input type="tel" id="phone" name="phone"
-                   pattern="[0-9]{10}" maxlength="10" required>
+                </table>
 
-            <fieldset>
-                <legend>Gender</legend>
+            </section>
 
-                <input type="radio" id="male"
-                       name="gender" value="male">
-                <label for="male">Male</label>
 
-                <input type="radio" id="female"
-                       name="gender" value="female">
-                <label for="female">Female</label>
+            <!-- INTERESTS AND GOALS -->
+            <section id="interest">
 
-                <input type="radio" id="other"
-                       name="gender" value="other">
-                <label for="other">Other</label>
-            </fieldset>
+                <h2>Interests and Goals</h2>
 
-            <label for="program">Program:</label>
-            <select id="program" name="program" required>
-                <option value="">Select</option>
-                <option value="BCT">BCT</option>
-                <option value="BCE">BCE</option>
-                <option value="BEI">BEI</option>
-            </select>
+                <div class="interest-container">
 
-            <fieldset>
-                <legend>Interests</legend>
+                    <div class="interest-box">
 
-                <input type="checkbox" id="web"
-                       name="interest" value="web">
-                <label for="web">Web Development</label>
+                        <h3>My hobbies</h3>
 
-                <input type="checkbox" id="ai"
-                       name="interest" value="ai">
-                <label for="ai">AI</label>
+                        <ul>
+                            <li>Listening music and dancing</li>
+                            <li>Playing badminton</li>
+                            <li>Travelling</li>
+                            <li>Knitting and crafting</li>
+                        </ul>
 
-                <input type="checkbox" id="network"
-                       name="interest" value="network">
-                <label for="network">Network</label>
-            </fieldset>
+                    </div>
 
-            <label for="message">Message:</label>
-            <textarea id="message" rows="4"
-                      name="message"></textarea>
 
-            <button type="submit">Send</button>
+                    <div class="interest-box">
 
-        </form>
-    </section>
+                        <h3>My goals</h3>
 
-</main>
+                        <ol>
+                            <li>Build a better project</li>
+                            <li>Develop and use any skill</li>
+                            <li>Learn playing guitar</li>
+                        </ol>
 
-<!-- FOOTER -->
-<footer>
-    <p>
-        &copy; 2026 Katuwal_Sushiksha |
-        <a href="#top">Back to top</a>
-    </p>
-</footer>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="right-column">
+
+        <!-- CONTACT FORM -->
+        <section id="contacts">
+
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full name:</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       required>
+
+
+                <label for="email">Email:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       required>
+
+
+                <!-- GENDER -->
+                <fieldset>
+
+                    <legend>Gender</legend>
+
+                    <input type="radio"
+                           id="male"
+                           name="gender"
+                           value="male">
+
+                    <label for="male">Male</label>
+
+                    <input type="radio"
+                           id="female"
+                           name="gender"
+                           value="female">
+
+                    <label for="female">Female</label>
+
+                    <input type="radio"
+                           id="other"
+                           name="gender"
+                           value="other">
+
+                    <label for="other">Other</label>
+
+                </fieldset>
+
+
+                <!-- PROGRAM -->
+                <label for="program">Program:</label>
+
+                <select id="program"
+                        name="program"
+                        required>
+
+                    <option value="">-- Select --</option>
+                    <option value="BCT">BCT</option>
+                    <option value="BCE">BCE</option>
+                    <option value="BEI">BEI</option>
+
+                </select>
+
+
+                <!-- INTERESTS -->
+                <fieldset>
+
+                    <legend>Interests</legend>
+
+                    <input type="checkbox"
+                           id="web"
+                           name="interest"
+                           value="web">
+
+                    <label for="web">Web Development</label>
+
+
+                    <input type="checkbox"
+                           id="ai"
+                           name="interest"
+                           value="ai">
+
+                    <label for="ai">AI</label>
+
+
+                    <input type="checkbox"
+                           id="network"
+                           name="interest"
+                           value="network">
+
+                    <label for="network">Network</label>
+
+                </fieldset>
+
+
+                <!-- MESSAGE -->
+                <label for="message">Message:</label>
+
+                <textarea id="message"
+                          rows="4"
+                          name="message"></textarea>
+
+
+                <button type="submit">Send</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>
+                &copy; 2026 Katuwal_Sushiksha |
+                <a href="#top">Back to top</a>
+            </p>
+
+        </footer>
+
+    </div>
+
+</div>
 
 </body>
 </html>

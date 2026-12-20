@@ -1,44 +1,71 @@
-/* Applies to all elements */
+
+/* APPLY TO ALL ELEMENTS */
 * {
     box-sizing: border-box;
 }
 
-/* body */
+
+/* BODY */
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
-    margin: 20px;
-    padding: 10px;
-    background-color: #e9eef5;
+    margin: 0;
+    padding: 20px;
+    background-color: white;
     color: #333333;
 }
 
-/* Hether */
+
+/* MAIN TWO COLUMN LAYOUT */
+.portfolio-layout {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    align-items: start;
+}
+
+
+/* LEFT COLUMN */
+.left-column {
+    background-color: #edf1f7;
+    padding: 15px;
+}
+
+
+/* HEADER */
 header {
     background-color: #203e60;
     color: white;
     text-align: center;
-    padding: 30px 20px;
+    padding: 25px 15px;
 }
 
 header h1 {
     color: white;
-    margin-bottom: 5px;
+    margin: 0;
 }
 
-/* navigation  */
+header p {
+    margin: 5px 0 15px;
+}
+
+
+/* NAVIGATION */
 nav {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 15px;
     flex-wrap: wrap;
-    margin-top: 15px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 8px 12px;
+    padding: 5px 8px;
     border-radius: 4px;
 }
 
@@ -46,35 +73,49 @@ nav a:hover {
     background-color: #42658a;
 }
 
-/* for main content  */
+
+/* MAIN CONTENT */
 main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 15px;
+    width: 100%;
 }
 
-/* section part  */
+
+/* SECTIONS */
 section {
     background-color: white;
-    padding: 20px;
-    margin-bottom: 25px;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
     border: 1px solid #d5dce5;
     border-radius: 8px;
 }
 
-/* headings  */
+
+/* HEADINGS */
 h1, h2, h3 {
     color: #203e60;
 }
 
-/* alter in image */
-#about img {
-    border-radius: 5px;
-    width: 400px;
-    height:250px;
+h2 {
+    margin-top: 0;
 }
 
-/* education content  */
+
+/* PROFILE IMAGE */
+#about img {
+    width: 130px;
+    height: 130px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+    margin: 15px 0;
+}
+
+
+/* EDUCATION TABLE */
 #education table {
     width: 100%;
     border-collapse: collapse;
@@ -85,12 +126,12 @@ h1, h2, h3 {
     background-color: #203e60;
     color: white;
     text-align: left;
-    padding: 12px;
+    padding: 8px;
     border: 1px solid #cccccc;
 }
 
 #education td {
-    padding: 12px;
+    padding: 8px;
     border: 1px solid #cccccc;
 }
 
@@ -102,10 +143,11 @@ h1, h2, h3 {
     background-color: #dce6f1;
 }
 
+
 /* HOBBIES AND GOALS */
 .interest-container {
     display: flex;
-    gap: 80px;
+    gap: 20px;
     align-items: flex-start;
 }
 
@@ -118,6 +160,14 @@ h1, h2, h3 {
     color: #203e60;
 }
 
+
+/* RIGHT COLUMN */
+.right-column {
+    background-color: #edf1f7;
+    padding: 15px;
+}
+
+
 /* CONTACT FORM */
 form {
     width: 100%;
@@ -129,36 +179,103 @@ form label {
 }
 
 
-/*for providing the text for each option*/
-fieldset label {
-    display: inline-block;
-    margin: 0 8px 0 0;
+/* TEXT INPUTS */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 7px;
+    margin-top: 3px;
+
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
 }
 
-/* for button */
+
+/* FIELDSETS */
+fieldset {
+    border: 1px solid #cccccc;
+    margin-top: 15px;
+    padding: 8px 12px;
+}
+
+legend {
+    padding: 0 4px;
+}
+
+
+/* RADIO AND CHECKBOX LABELS */
+fieldset label {
+    display: inline-block;
+    margin: 0 3px 0 0;
+}
+
+fieldset input {
+    margin-left: 0;
+}
+
+
+/* MESSAGE BOX */
+textarea {
+    resize: vertical;
+}
+
+
+/* SEND BUTTON */
 button {
     background-color: #203e60;
     color: white;
+
     border: none;
-    padding: 10px 25px;
+    padding: 8px 22px;
+
     border-radius: 4px;
     cursor: pointer;
-    margin-top: 10px;
-}
 
+    margin-top: 12px;
+}
 
 button:hover {
     background-color: #42658a;
 }
 
-/* for footer part  */
+
+/* FOOTER */
 footer {
     background-color: #d5e0ef;
     text-align: center;
-    padding: 20px;
+    padding: 15px;
     margin-top: 20px;
+}
+
+footer p {
+    margin: 10px 0;
 }
 
 footer a {
     color: #203e60;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+
+    .portfolio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    body {
+        padding: 10px;
+    }
+
 }
